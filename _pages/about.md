@@ -12,7 +12,7 @@ profile:
 
   more_info: #>
    <p>
-    A correspondence with Freeman Dyson on education an freedom that I treasure
+    A correspondence with Freeman Dyson on intelectual freedom that I treasure
     <a href="/assets/pdf/dyson.pdf" target="_blank" rel="noopener noreferrer">PDF →</a>
    </p>
 
