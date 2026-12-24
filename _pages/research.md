@@ -134,6 +134,15 @@ horizontal: false
 
   </div>
 
+<div class="research-intro">
+  <img
+    class="research-figure"
+    src="{{ '/assets/img/research/aharonov-bohm.webp' | relative_url }}"
+    alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
+    width="1536"
+    height="1024"
+    decoding="async"
+  >
 
   <div class="research-content">
 
