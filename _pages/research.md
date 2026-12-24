@@ -139,8 +139,7 @@ horizontal: false
     class="research-figure"
     src="{{ '/assets/img/aharonov-bohm.webp' | relative_url }}"
     alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
-    width="1536"
-    height="1024"
+    style="display: block; width: 280px; max-width: 100%; height: auto; margin: 0 auto 1.5rem;"
     decoding="async"
   >
   <div class="research-content">
