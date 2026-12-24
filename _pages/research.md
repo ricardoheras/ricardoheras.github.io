@@ -134,12 +134,8 @@ horizontal: false
 
   </div>
 
-<div class="research-intro">
-    <p class="research-description">
-    I am drawn to the geometric and topological side of quantum theory, especially to those situations in which electromagnetic interactions seem to conspire with geometry and topology. Gauge structure, nonlocality, electromagnetic duality and magnetic charge all belong to this picture. To me, the geometrisation of interaction is one of the most elegant ideas in quantum theory.
-  </p>
 
-  <div class="profile float-right" style="width: 30%;">
+    <div class="profile float-right" style="width: 30%;">
   <img
     class="research-figure img-fluid"
     src="{{ '/assets/img/aharonov-bohm.webp' | relative_url }}"
