@@ -12,9 +12,7 @@ horizontal: false
 
 
 
-/* ==================================================
-   RESEARCH
-   ================================================== */
+
 <style>
 .post-description {
   font-size: 1.3rem !important;
