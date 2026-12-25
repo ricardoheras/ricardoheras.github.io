@@ -153,10 +153,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          It is a Sunday afternoon. A physicist reaches for a pen.
-          A moment later he puts it down. With a little help from
-          Don Quixote and Sancho Panza, I try to find out what
-          happened in between.
+          
         </div>
 
         <div class="paper-citation">
@@ -185,10 +182,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          What makes two physicists worth bringing together?
-          Part of the answer, I suspect, lies in what each has
-          learnt to do alone. Here I make the case for encouraging
-          independent thought in physics students.
+          
         </div>
 
         <div class="paper-citation">
@@ -241,9 +235,7 @@ horizontal: false
   <div class="research-content">
 
     <p class="research-description">
-      Suppose a student sets out to solve ten problems, becomes
-      fascinated by the first and spends the rest of the afternoon
-      inventing an eleventh. How much physics has the student learnt?
+      
     </p>
 
 
@@ -261,11 +253,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          When I was an undergraduate, the editor of
-          <em>Physics Today</em> asked how I would like to be
-          taught physics. I took my cue from Richard Feynman’s
-          Physics X, a course in which the students chose
-          the questions.
+          
         </div>
 
         <div class="paper-citation">
