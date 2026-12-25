@@ -555,49 +555,8 @@ horizontal: false
       </div>
 
 
-      <!-- ==========================================
-           Article 4
-           ========================================== -->
 
-      <div class="research-paper">
-
-        <div class="paper-title">
-          Birth accelerations of neutron stars
-        </div>
-
-        <div class="paper-summary">
-          An early model of neutron-star birth in which rotational-energy
-          loss, magnetic-field decay and the acquisition of space velocity
-          are treated as interconnected processes. The resulting energy
-          balance suggests that newly born neutron stars may undergo
-          extremely large accelerations during a short and highly energetic
-          stage of their evolution.
-        </div>
-
-        <div class="paper-citation">
-          Ricardo Heras,
-          <em>Proceedings of the International Astronomical Union</em>,
-          <b>S291</b>, 399–401 (2013)
-        </div>
-
-        <div class="paper-links">
-
-          <a href="https://ricardoheras.github.io/assets/pdf/rh4.pdf">
-            PDF
-          </a>
-
-          &nbsp;·&nbsp;
-
-          <a href="https://doi.org/10.1017/S1743921312024271">
-            DOI
-          </a>
-
-        </div>
-
-      </div>
-
-
-    </div>
+    
 
   </div>
 
