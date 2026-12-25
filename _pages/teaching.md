@@ -143,6 +143,25 @@ horizontal: false
   </div>
 
 
+
+    <div class="profile float-right" style="width: 30%;">
+  <img
+    class="research-figure img-fluid"
+    src="{{ '/assets/img/dirac-monopole.webp' | relative_url }}"
+    alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
+    width="216"
+    height="144"
+    style="display: block; width: 100%; max-width: 216px; height: auto;"
+    decoding="async"
+  >
+</div>
+
+<div class="clearfix" style="margin-bottom: 2.2rem;">
+  <p class="research-description" style="margin: 0; text-align: left;">
+    
+  </p>
+</div>
+
   <div class="teaching-content">
 
     <p class="teaching-description">
