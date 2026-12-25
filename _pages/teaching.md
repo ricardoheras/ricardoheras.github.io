@@ -2,7 +2,7 @@
 layout: page
 title: teaching
 permalink: /teaching/
-description: A collection of articles in the European Journal of Physics
+description: A collection of articles in Contemporary Physics and the European Journal of Physics
 nav: true
 nav_order: 4
 horizontal: false
@@ -122,6 +122,83 @@ horizontal: false
 }
 
 </style>
+
+
+
+
+<!-- ==================================================
+     QUANTUM MECHANICS
+     ================================================== -->
+
+<section class="teaching-section">
+
+  <div class="teaching-heading">
+
+    <h2 class="teaching-title">
+      Quantum Mechanics
+    </h2>
+
+    <div class="teaching-divider"></div>
+
+  </div>
+
+
+  <div class="teaching-content">
+
+    <p class="teaching-description">
+      
+    </p>
+
+
+    <div class="teaching-papers">
+
+
+      <!-- ==========================================
+           Article 16
+           ========================================== -->
+
+      <div class="teaching-paper">
+
+        <div class="paper-title">
+          Dirac quantisation condition: a comprehensive review
+        </div>
+
+        <div class="paper-summary">
+          A pedagogical review of the Dirac quantisation condition and its
+          underlying physics. Gauge invariance, singular potentials,
+          single-valued wave functions, the Dirac string and electromagnetic
+          angular momentum are developed through several quantum-mechanical
+          and semiclassical derivations of charge quantisation.
+        </div>
+
+        <div class="paper-citation">
+          Ricardo Heras,
+          <em>Contemporary Physics</em>,
+          <b>59</b>, 331–355 (2018)
+        </div>
+
+        <div class="paper-links">
+
+          <a href="https://ricardoheras.github.io/assets/pdf/rh16.pdf">
+            PDF
+          </a>
+
+          &nbsp;·&nbsp;
+
+          <a href="https://doi.org/10.1080/00107514.2018.1527974">
+            DOI
+          </a>
+
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
 
 
 <!-- ==================================================
@@ -399,83 +476,6 @@ horizontal: false
   </div>
 
 </section>
-
-
-
-<!-- ==================================================
-     QUANTUM MECHANICS
-     ================================================== -->
-
-<section class="teaching-section">
-
-  <div class="teaching-heading">
-
-    <h2 class="teaching-title">
-      Quantum Mechanics
-    </h2>
-
-    <div class="teaching-divider"></div>
-
-  </div>
-
-
-  <div class="teaching-content">
-
-    <p class="teaching-description">
-      
-    </p>
-
-
-    <div class="teaching-papers">
-
-
-      <!-- ==========================================
-           Article 16
-           ========================================== -->
-
-      <div class="teaching-paper">
-
-        <div class="paper-title">
-          Dirac quantisation condition: a comprehensive review
-        </div>
-
-        <div class="paper-summary">
-          A pedagogical review of the Dirac quantisation condition and its
-          underlying physics. Gauge invariance, singular potentials,
-          single-valued wave functions, the Dirac string and electromagnetic
-          angular momentum are developed through several quantum-mechanical
-          and semiclassical derivations of charge quantisation.
-        </div>
-
-        <div class="paper-citation">
-          Ricardo Heras,
-          <em>Contemporary Physics</em>,
-          <b>59</b>, 331–355 (2018)
-        </div>
-
-        <div class="paper-links">
-
-          <a href="https://ricardoheras.github.io/assets/pdf/rh16.pdf">
-            PDF
-          </a>
-
-          &nbsp;·&nbsp;
-
-          <a href="https://doi.org/10.1080/00107514.2018.1527974">
-            DOI
-          </a>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
 
 
 <!-- ==================================================
