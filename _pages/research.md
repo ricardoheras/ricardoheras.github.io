@@ -482,18 +482,6 @@ horizontal: false
 
   </div>
 
-
-  <div class="research-content">
-
-    <p class="research-description">
-      I no longer work on neutron-star astrophysics, but it was the subject
-      through which I first found my way into physics. My early work explored
-      the violent birth of neutron stars, particularly the possible connections
-      between magnetic-field evolution, rapid rotation, magnetorotational
-      instabilities and the unusually large space velocities observed in
-      pulsars.
-    </p>
-
  </div>
 
     <div class="profile float-right" style="width: 30%;">
@@ -507,6 +495,18 @@ horizontal: false
     decoding="async"
   >
 </div>
+  <div class="research-content">
+
+    <p class="research-description">
+      I no longer work on neutron-star astrophysics, but it was the subject
+      through which I first found my way into physics. My early work explored
+      the violent birth of neutron stars, particularly the possible connections
+      between magnetic-field evolution, rapid rotation, magnetorotational
+      instabilities and the unusually large space velocities observed in
+      pulsars.
+    </p>
+
+
 
 
 
