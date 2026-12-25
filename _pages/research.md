@@ -138,7 +138,7 @@ horizontal: false
     <div class="profile float-right" style="width: 30%;">
   <img
     class="research-figure img-fluid"
-    src="{{ '/assets/img/aharonov-bohm.webp' | relative_url }}"
+    src="{{ '/assets/img/aharonov-bohm1.webp' | relative_url }}"
     alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
     width="180"
     height="120"
@@ -324,7 +324,7 @@ horizontal: false
       </div>
 
 
-    </div>
+    
 
   </div>
 
@@ -348,6 +348,17 @@ horizontal: false
 
   </div>
 
+    <div class="profile float-right" style="width: 30%;">
+  <img
+    class="research-figure img-fluid"
+    src="{{ '/assets/img/electron-radiation.webp' | relative_url }}"
+    alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
+    width="180"
+    height="120"
+    style="display: block; width: 100%; max-width: 180px; height: auto;"
+    decoding="async"
+  >
+</div>
 
   <div class="research-content">
 
