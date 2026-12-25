@@ -137,10 +137,7 @@ horizontal: false
   <div class="research-content">
 
     <p class="research-description">
-      I spend a good deal of my time wondering what a physicist
-      can learn about nature. Every now and then I find myself
-      wondering what a lifetime of doing physics does to the
-      physicist.
+     We devote considerable thought to the kind of physics we would like to do. How much thought do we devote to the kind of human beings we would like to become in the process? 
     </p>
 
 
