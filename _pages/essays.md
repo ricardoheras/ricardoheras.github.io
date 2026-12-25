@@ -9,24 +9,28 @@ horizontal: false
 
 ---
 
-<style>
+
 
 
 /* ==================================================
    RESEARCH
    ================================================== */
-
-.research-section {
-  margin-bottom: 4rem;
+<style>
+.post-description {
+  font-size: 1.3rem !important;
 }
+</style>
+
+<style>
 
 
-/* --------------------------------------------------
-   Section heading
-   -------------------------------------------------- */
 
-.research-heading {
-  margin-bottom: 1.8rem;
+/* ==================================================
+   TEACHING
+   ================================================== */
+
+.essays-section {
+  margin-bottom: 4rem;
 }
 
 .research-title {
