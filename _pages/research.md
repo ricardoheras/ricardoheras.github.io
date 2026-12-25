@@ -142,7 +142,7 @@ horizontal: false
     alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
     width="216"
     height="144"
-    style="display: block; width: 100%; max-width: 180px; height: auto;"
+    style="display: block; width: 100%; max-width: 216px; height: auto;"
     decoding="async"
   >
 </div>
@@ -355,7 +355,7 @@ horizontal: false
     alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
     width="216"
     height="144"
-    style="display: block; width: 100%; max-width: 180px; height: auto;"
+    style="display: block; width: 100%; max-width: 216px; height: auto;"
     decoding="async"
   >
 </div>
@@ -480,7 +480,7 @@ horizontal: false
 
     <div class="research-divider"></div>
 
-  </div>
+  
 
  </div>
 
@@ -491,7 +491,7 @@ horizontal: false
     alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
     width="216"
     height="144"
-    style="display: block; width: 100%; max-width: 180px; height: auto;"
+    style="display: block; width: 100%; max-width: 216px; height: auto;"
     decoding="async"
   >
 </div>
