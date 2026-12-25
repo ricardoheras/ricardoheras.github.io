@@ -2,7 +2,7 @@
 layout: page
 title: essays
 permalink: /essays/
-description:
+description: On being a physicist and other intellectual adventures
 nav: true
 nav_order: 5
 horizontal: false
