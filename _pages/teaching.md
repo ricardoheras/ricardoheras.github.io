@@ -2,7 +2,7 @@
 layout: page
 title: teaching
 permalink: /teaching/
-description: A collection of pedagogical articles
+description: A collection of articles in the European Journal of Physics
 nav: true
 nav_order: 4
 horizontal: false
@@ -144,10 +144,7 @@ horizontal: false
   <div class="teaching-content">
 
     <p class="teaching-description">
-      These papers explore alternative mathematical and pedagogical routes
-      through classical electrodynamics, with particular emphasis on
-      Helmholtz theorems, causality, retarded fields and electromagnetic
-      potentials.
+      
     </p>
 
 
@@ -307,9 +304,7 @@ horizontal: false
   <div class="teaching-content">
 
     <p class="teaching-description">
-      These papers present elementary routes to the Lorentz transformations,
-      emphasising the geometrical structure of spacetime and the special
-      role played by the wave equation and the d'Alembert operator.
+      
     </p>
 
 
@@ -427,9 +422,7 @@ horizontal: false
   <div class="teaching-content">
 
     <p class="teaching-description">
-      This work uses the Dirac quantisation condition as an entry point into
-      some of the deepest connections between quantum mechanics,
-      electromagnetism, gauge invariance and magnetic monopoles.
+      
     </p>
 
 
@@ -505,10 +498,7 @@ horizontal: false
   <div class="teaching-content">
 
     <p class="teaching-description">
-      These papers revisit episodes in the conceptual development of
-      electromagnetism and special relativity, particularly Feynman's
-      approach to electromagnetic potentials and the early role of the
-      wave equation in the emergence of spacetime transformations.
+      
     </p>
 
 
