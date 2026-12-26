@@ -550,12 +550,26 @@ horizontal: false
     <div class="teaching-divider"></div>
 
   </div>
+</div>
 
+
+
+    <div class="profile float-right" style="width: 30%;">
+  <img
+    class="research-figure img-fluid"
+    src="{{ '/assets/img/feynman-notes.webp' | relative_url }}"
+    alt="A closed electron path passes through the hole of a toroidal solenoid and returns around the outside."
+    width="216"
+    height="144"
+    style="display: block; width: 100%; max-width: 216px; height: auto;"
+    decoding="async"
+  >
+</div>
 
   <div class="teaching-content">
 
     <p class="teaching-description">
-      One of the pleasures of reading old scientific papers and handwritten notes is discovering how differently familiar ideas might have developed. My excursions into the history of physics have taken me from Voigt’s investigations of the Doppler effect in 1887 to Feynman’s unconventional ideas on teaching electrodynamics in 1963.
+      One of the pleasures of reading old scientific papers and handwritten notes is discovering how differently familiar ideas might have developed. My excursions into the history of physics have taken me from Voigt’s investigations of the Doppler effect in 1887 and its conenction to space-time transformations to Feynman’s unconventional ideas on teaching electrodynamics in 1963.
     </p>
 
 
