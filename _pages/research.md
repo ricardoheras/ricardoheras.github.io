@@ -560,4 +560,3 @@ horizontal: false
 
   </div>
 
-</section>
