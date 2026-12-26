@@ -549,7 +549,7 @@ horizontal: false
 
     <div class="teaching-divider"></div>
 
-  </div>
+  
 </div>
 
 
