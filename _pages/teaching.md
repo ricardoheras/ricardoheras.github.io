@@ -158,7 +158,7 @@ horizontal: false
 
 <div class="clearfix" style="margin-bottom: 2.2rem;">
   <p class="research-description" style="margin: 0; text-align: left;">
-    hhhhhhhhhhhh
+    How many magnetic monopoles would it take to explain the quantisation of electric charge throughout the Universe? According to Dirac, a single one would do. I find this one of the most beautiful connections between quantum mechanics and electromagnetism.
   </p>
 </div>
 
@@ -252,7 +252,7 @@ horizontal: false
 
 <div class="clearfix" style="margin-bottom: 2.2rem;">
   <p class="research-description" style="margin: 0; text-align: left;">
-    I am drawn to the geometric and topological side of quantum theory, especially to those situations in which electromagnetic interactions seem to conspire with geometry and topology. Gauge structure, nonlocality, electromagnetic duality and magnetic charge all belong to this picture. To me, the geometrisation of interaction is one of the most elegant ideas in quantum theory.
+    I have always found it curious that Helmholtz’s theorem, so useful in electrostatics and magnetostatics, should practically disappear from textbooks once the fields begin to vary with time. Here I explore how suitable generalisations of this theorem offer elegant routes to the retarded electromagnetic fields and potentials.
   </p>
 </div>
 
@@ -431,7 +431,7 @@ horizontal: false
 
 <div class="clearfix" style="light-cone: 2.2rem;">
   <p class="research-description" style="margin: 0; text-align: left;">
-    I am drawn to the geometric and topological side of quantum theory, especially to those situations in which electromagnetic interactions seem to conspire with geometry and topology. Gauge structure, nonlocality, electromagnetic duality and magnetic charge all belong to this picture. To me, the geometrisation of interaction is one of the most elegant ideas in quantum theory.
+    What can the wave equation tell us about the geometry of spacetime? Quite a remarkable amount, as it turns out. I am particularly fond of those derivations of the Lorentz transformations that reveal the intimate connection between wave propagation and spacetime symmetries.
   </p>
 </div>
 
@@ -555,7 +555,7 @@ horizontal: false
   <div class="teaching-content">
 
     <p class="teaching-description">
-      
+      One of the pleasures of reading old scientific papers and handwritten notes is discovering how differently familiar ideas might have developed. My excursions into the history of physics have taken me from Voigt’s investigations of the Doppler effect in 1887 to Feynman’s unconventional ideas on teaching electrodynamics in 1963.
     </p>
 
 
