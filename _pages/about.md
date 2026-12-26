@@ -15,6 +15,10 @@ profile:
     A correspondence with Freeman Dyson that I treasure
     <a href="/assets/pdf/dyson.pdf" target="_blank" rel="noopener noreferrer">PDF →</a>
    </p>
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:r.heras@bham.ac.uk">r.heras@bham.ac.uk</a>
+    </p>
 
 news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
