@@ -235,7 +235,7 @@ horizontal: false
     <div class="teaching-divider"></div>
 
   </div>
-</div>
+
 
 
     <div class="profile float-right" style="width: 30%;">
