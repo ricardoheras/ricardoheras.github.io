@@ -153,7 +153,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          
+          A Quixotic defence of intellectual freedom, the human spirit and the delightful imprudence of falling in love with an idea in physics.
         </div>
 
         <div class="paper-citation">
