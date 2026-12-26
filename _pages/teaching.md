@@ -2,7 +2,7 @@
 layout: page
 title: teaching
 permalink: /teaching/
-description: A collection of articles in Contemporary Physics and the European Journal of Physics
+description: A collection of pedagogical articles 
 nav: true
 nav_order: 4
 horizontal: false
