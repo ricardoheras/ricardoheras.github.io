@@ -162,7 +162,7 @@ horizontal: false
 
         <div class="paper-links">
 
-          <a href="{{ '/assets/pdf/quixotic.pdf' | relative_url }}">
+          <a href="{{ '/assets/pdf/quixotic.spirit.pdf' | relative_url }}">
             PDF
           </a>
 
