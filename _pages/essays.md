@@ -182,7 +182,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          
+          I defense the independence of mind that makes great physicists so admirable and their students, on occasion, so inconvenient.
         </div>
 
         <div class="paper-citation">
@@ -235,7 +235,7 @@ horizontal: false
   <div class="research-content">
 
     <p class="research-description">
-      
+      At the invitation of the editor of Physics Today, I ventured to suggest that my undergraduate studies in physics ought to leave me a little time to think about physics.
     </p>
 
 
