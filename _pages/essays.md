@@ -135,7 +135,7 @@ horizontal: false
   <div class="research-content">
 
     <p class="research-description">
-     We devote considerable thought to the kind of physics we would like to do. How much thought do we devote to the kind of human beings we would like to become in the process? 
+     
     </p>
 
 
