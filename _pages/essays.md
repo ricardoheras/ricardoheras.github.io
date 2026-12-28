@@ -235,7 +235,7 @@ horizontal: false
   <div class="research-content">
 
     <p class="research-description">
-      At the invitation of the editor of Physics Today, I ventured to suggest that my undergraduate studies in physics ought to leave me a little time to think about physics.
+      
     </p>
 
 
@@ -253,7 +253,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          
+        At the invitation of the editor of Physics Today, I ventured to suggest that my undergraduate studies in physics ought to leave me a little time to think about physics.
         </div>
 
         <div class="paper-citation">
