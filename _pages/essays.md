@@ -182,7 +182,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          I defense the independence of mind that makes great physicists so admirable and their students, on occasion, so inconvenient.
+          I defend the independence of mind that makes great physicists so admirable and their students, on occasion, so inconvenient.
         </div>
 
         <div class="paper-citation">
