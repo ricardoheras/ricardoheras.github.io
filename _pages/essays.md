@@ -157,7 +157,7 @@ horizontal: false
         </div>
 
         <div class="paper-citation">
-          Ricardo Heras
+          Ricardo Heras, 2026
         </div>
 
         <div class="paper-links">
