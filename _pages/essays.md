@@ -182,7 +182,7 @@ horizontal: false
         </div>
 
         <div class="paper-summary">
-          I defend the independence of mind that makes great physicists so admirable and their students, on occasion, so inconvenient.
+         A defence of independence of mind, a quality much admired in great physicists and rather less cultivated in the teaching of physics.
         </div>
 
         <div class="paper-citation">
