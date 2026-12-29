@@ -6,7 +6,7 @@ subtitle:  # <a href='#'>University of Birmingham</a>. Address. Contacts. Motto.
 
 profile:
   align: right
-  image: pic3.webp
+  image: pic.webp
   image_circular: true # crops the image to make it circular 
  
 
